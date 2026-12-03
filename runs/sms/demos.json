@@ -1,0 +1,33 @@
+{
+  "device": "cpu",
+  "prompt": "Every effort moves you",
+  "generation": {
+    "generated_text": "Every effort moves you,,,,,,,,,,,,,,,,"
+  },
+  "sms": [
+    {
+      "text": "Can you pick up milk on your way home?",
+      "expected": "ham",
+      "label": "ham",
+      "spam_score": 0.0021
+    },
+    {
+      "text": "Hi Alex, the study group starts at three in room 205.",
+      "expected": "ham",
+      "label": "ham",
+      "spam_score": 0.0022
+    },
+    {
+      "text": "Congratulations! Reply WIN to claim your free shopping voucher today.",
+      "expected": "spam",
+      "label": "spam",
+      "spam_score": 0.9982
+    },
+    {
+      "text": "URGENT! You have won a cash prize. Text CLAIM now to collect your reward.",
+      "expected": "spam",
+      "label": "spam",
+      "spam_score": 0.9977
+    }
+  ]
+}
